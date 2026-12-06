@@ -1,0 +1,49 @@
+{
+  "student_name": PZ,
+  "timestamp": "2026-12-05T18:20:04.773197",
+  "python_version": "3.11.18 (main, Oct 26 2026, 11:32:31) [Clang 21.1.8 ]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "NumPy": {
+      "installed": true,
+      "version": "2.4.6",
+      "error": null
+    },
+    "Pandas": {
+      "installed": true,
+      "version": "3.1.2",
+      "error": null
+    },
+    "Matplotlib": {
+      "installed": true,
+      "version": "3.11.2",
+      "error": null
+    },
+    "Seaborn": {
+      "installed": true,
+      "version": "0.13.2",
+      "error": null
+    },
+    "SciPy": {
+      "installed": true,
+      "version": "1.17.1",
+      "error": null
+    },
+    "scikit-learn": {
+      "installed": true,
+      "version": "1.9.1",
+      "error": null
+    },
+    "Biopython": {
+      "installed": true,
+      "version": "1.88",
+      "error": null
+    },
+    "PyRosetta": {
+      "installed": true,
+      "version": "unknown",
+      "error": null
+    }
+  },
+  "verification_passed": true
+}
